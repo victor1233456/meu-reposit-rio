@@ -1,100 +1,145 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfólio pessoal e profissional: apresentação, habilidades, projetos e contato.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <meta name="description" content="Portfólio pessoal e profissional de estudante de tecnologia e desenvolvimento web.">
   <title>Portfólio | Seu Nome</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body>
-  <header class="site-header" id="inicio">
-    <a class="brand" href="#inicio" aria-label="Voltar ao início">SEU<span>NOME.</span></a>
-    <nav aria-label="Navegação principal">
-      <ul>
-        <li><a href="#sobre">Sobre</a></li><li><a href="#profissional">Profissional</a></li>
-        <li><a href="#horarios">Disponibilidade</a></li><li><a href="#contato">Contato</a></li>
-      </ul>
-    </nav>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#inicio" aria-label="Seu Nome - início">SN<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu-principal" class="main-nav" aria-label="Menu principal">
+        <a href="#sobre">Sobre</a><a href="#habilidades">Habilidades</a><a href="#projetos">Projetos</a><a href="#trajetoria">Trajetória</a><a class="nav-contact" href="#contato">Contato <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
   </header>
-  <main>
-    <section class="hero" aria-labelledby="titulo-principal">
+
+  <main id="conteudo">
+    <section class="hero section-wrap" id="inicio">
       <div class="hero-copy">
-        <p class="eyebrow">PORTFÓLIO PESSOAL E PROFISSIONAL</p>
-        <h1 id="titulo-principal">Olá, eu sou <span>Seu Nome</span>.</h1>
-        <h2>Estudante de Tecnologia e Desenvolvimento Web</h2>
-        <p>Este é meu espaço para compartilhar um pouco da minha história, meus interesses, habilidades e projetos. Estou sempre aprendendo e buscando novos desafios.</p>
-        <a class="button-link" href="#profissional">Conheça meu trabalho <span aria-hidden="true">↗</span></a>
-      </div>
-      <div class="hero-visual">
-        <img src="assets/avatar.svg" alt="Ilustração abstrata de uma pessoa usando um computador">
-        <span class="visual-tag">Aprender • Criar • Evoluir</span>
-      </div>
-    </section>
-    <section id="sobre" class="section-block">
-      <div class="section-heading"><p class="eyebrow">UM POUCO SOBRE MIM</p><h2>Minha parte pessoal</h2></div>
-      <div class="about-grid">
-        <article class="content-card about-card">
-          <h3>Quem sou</h3>
-          <p>Meu nome é <strong>Seu Nome</strong> e sou estudante do curso Técnico em Informática. Tenho interesse por tecnologia, criatividade e por entender como as coisas funcionam. Use este espaço para contar sua história com suas próprias palavras.</p>
-        </article>
-        <article class="content-card"><h3>Interesses</h3><ul class="styled-list">
-          <li>Computadores e tecnologia</li><li>Desenvolvimento de sites</li><li>Jogos e cultura digital</li><li>Aprender coisas novas</li>
-        </ul></article>
-        <article class="content-card"><h3>Objetivos pessoais</h3><ol class="numbered-list">
-          <li>Concluir minha formação técnica.</li><li>Desenvolver projetos próprios.</li><li>Aprender novas linguagens e ferramentas.</li><li>Construir minha carreira na tecnologia.</li>
-        </ol></article>
-      </div>
-    </section>
-    <section id="profissional" class="section-block">
-      <div class="section-heading"><p class="eyebrow">FORMAÇÃO E COMPETÊNCIAS</p><h2>Minha parte profissional</h2><p>Conhecimentos que estou desenvolvendo durante minha formação.</p></div>
-      <div class="grade-cards">
-        <article class="content-card"><span class="card-number">01</span><h3>Formação</h3><p><strong>Técnico em Informática</strong></p><p>Instituição: <em>adicione o nome da sua instituição</em></p><p>Status: Em andamento</p></article>
-        <article class="content-card"><span class="card-number">02</span><h3>Desenvolvimento Web</h3><p>HTML5 semântico, estruturação de páginas, CSS3, layouts responsivos e fundamentos de JavaScript.</p></article>
-        <article class="content-card"><span class="card-number">03</span><h3>Ferramentas</h3><p>Visual Studio Code, Git e GitHub. Estou ampliando minha prática com projetos e exercícios.</p></article>
-      </div>
-    </section>
-    <section class="section-block">
-      <div class="section-heading"><p class="eyebrow">NA PRÁTICA</p><h2>Projetos e experiências</h2></div>
-      <div class="grade-cards">
-        <article class="content-card project-card"><span class="project-label">PROJETO 01</span><h3>Meu primeiro portfólio</h3><p>Construção de uma página pessoal usando HTML5 semântico, CSS3 e JavaScript.</p><p class="muted">Tecnologias: HTML • CSS • JavaScript</p></article>
-        <article class="content-card project-card"><span class="project-label">PROJETO 02</span><h3>Projeto em desenvolvimento</h3><p>Adicione aqui um projeto que você desenvolveu, explicando o objetivo e o que aprendeu.</p><p class="muted">Tecnologias: informe as tecnologias utilizadas</p></article>
-      </div>
-    </section>
-    <section id="horarios" class="section-block">
-      <div class="section-heading"><p class="eyebrow">ORGANIZAÇÃO</p><h2>Horários e disponibilidade</h2><p>Exemplo de tabela para apresentar sua disponibilidade. Ajuste os horários conforme sua rotina.</p></div>
-      <div class="table-wrap"><table>
-        <thead><tr><th scope="col">Dia</th><th scope="col">Manhã</th><th scope="col">Tarde</th><th scope="col">Noite</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Segunda a sexta</th><td>Estudos</td><td>Atividades pessoais</td><td>Disponível*</td></tr>
-          <tr><th scope="row">Sábado</th><td>Disponível*</td><td>Projetos</td><td>Tempo livre</td></tr>
-          <tr><th scope="row">Domingo</th><td colspan="3">Descanso e organização da semana</td></tr>
-        </tbody>
-      </table></div>
-      <p class="table-note">* Exemplo ilustrativo. Atualize esta tabela com seus horários reais.</p>
-    </section>
-    <section id="contato" class="section-block contact-section">
-      <div class="section-heading"><p class="eyebrow">VAMOS CONVERSAR</p><h2>Entre em contato</h2><p>Preencha o formulário para deixar uma mensagem.</p></div>
-      <form id="form-contato" novalidate>
-        <div class="form-row">
-          <div class="form-field"><label for="nome">Nome</label><input type="text" id="nome" name="nome" placeholder="Digite seu nome" autocomplete="name" required></div>
-          <div class="form-field"><label for="email">E-mail</label><input type="email" id="email" name="email" placeholder="voce@exemplo.com" autocomplete="email" required></div>
+        <p class="eyebrow"><span class="status-dot"></span> DISPONÍVEL PARA APRENDER E COLABORAR</p>
+        <h1>Transformando curiosidade em <span class="gradient-text">ideias digitais.</span></h1>
+        <p class="hero-lead">Olá! Eu sou <strong>Seu Nome</strong>, estudante de Técnico em Informática e entusiasta de tecnologia. Gosto de aprender, criar soluções e transformar ideias em projetos.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projetos">Ver projetos <span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost" href="#contato">Vamos conversar</a>
         </div>
-        <div class="form-field"><label for="assunto">Assunto</label><input type="text" id="assunto" name="assunto" placeholder="Sobre o que deseja conversar?"></div>
-        <div class="form-field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..." required></textarea></div>
-        <button class="submit-button" type="submit">Enviar mensagem <span aria-hidden="true">→</span></button>
-        <p id="mensagem-retorno" role="status" aria-live="polite"></p>
-      </form>
+        <div class="hero-meta"><span>HTML • CSS • JavaScript</span><span class="meta-separator"></span><span>Aprendizado contínuo</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustração de computador e código">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-bar"><i></i><i></i><i></i><span>meu-projeto.js</span></div>
+          <div class="code-lines" aria-hidden="true">
+            <p><b>01</b> <span class="code-purple">const</span> <span class="code-blue">objetivo</span> = {</p>
+            <p><b>02</b> &nbsp; aprender: <span class="code-green">true</span>,</p>
+            <p><b>03</b> &nbsp; criar: <span class="code-green">"todos os dias"</span>,</p>
+            <p><b>04</b> &nbsp; evoluir: <span class="code-green">"sempre"</span></p>
+            <p><b>05</b> };</p>
+            <p><b>06</b> <span class="code-purple">console</span>.log(objetivo);<span class="cursor">▌</span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-top"> &lt;/&gt; HTML5</div>
+        <div class="floating-chip chip-bottom">✦ Criatividade</div>
+      </div>
+      <a class="scroll-cue" href="#sobre"><span></span> Role para conhecer</a>
+    </section>
+
+    <section class="section-wrap section" id="sobre">
+      <div class="section-label"><span>01</span> SOBRE MIM</div>
+      <div class="about-layout">
+        <div><h2>Um pouco de <span class="gradient-text">quem sou.</span></h2></div>
+        <div class="about-copy">
+          <p>Sou uma pessoa curiosa, dedicada e interessada em tecnologia. Atualmente estou construindo minha base em desenvolvimento web e informática, explorando como design e programação podem trabalhar juntos para criar experiências úteis e agradáveis.</p>
+          <p>Meu objetivo é continuar evoluindo por meio de estudos, prática e projetos reais. Acredito que cada projeto é uma oportunidade de aprender algo novo.</p>
+          <div class="personal-tags"><span>Tecnologia</span><span>Games</span><span>Criação</span><span>Aprendizado</span></div>
+        </div>
+      </div>
+      <div class="value-grid">
+        <article class="value-card"><span class="card-icon">✦</span><h3>Curiosidade</h3><p>Gosto de descobrir como as coisas funcionam e experimentar novas ideias.</p></article>
+        <article class="value-card"><span class="card-icon">⌘</span><h3>Prática</h3><p>Transformo conteúdos estudados em pequenos projetos e experiências.</p></article>
+        <article class="value-card"><span class="card-icon">↗</span><h3>Evolução</h3><p>Busco melhorar continuamente minhas habilidades técnicas e criativas.</p></article>
+      </div>
+    </section>
+
+    <section class="section-wrap section" id="habilidades">
+      <div class="section-label"><span>02</span> HABILIDADES</div>
+      <div class="section-heading"><h2>Ferramentas que estou <span class="gradient-text">desenvolvendo.</span></h2><p>Conhecimentos adquiridos na formação e praticados em projetos pessoais.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">5</span><span class="skill-level">Em desenvolvimento</span></div><h3>HTML5</h3><p>Estrutura semântica, formulários, acessibilidade básica e organização de conteúdo.</p><div class="skill-track"><span style="--level:78%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">✳</span><span class="skill-level">Em desenvolvimento</span></div><h3>CSS3</h3><p>Layouts flexíveis, Grid, responsividade, variáveis e estilização de interfaces.</p><div class="skill-track"><span style="--level:68%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">JS</span><span class="skill-level">Fundamentos</span></div><h3>JavaScript</h3><p>Manipulação do DOM, eventos, validação de formulários e lógica de programação.</p><div class="skill-track"><span style="--level:45%"></span></div></article>
+        <article class="skill-card"><div class="skill-top"><span class="skill-icon">⌘</span><span class="skill-level">Uso frequente</span></div><h3>Git & GitHub</h3><p>Versionamento, repositórios, commits e publicação de páginas com GitHub Pages.</p><div class="skill-track"><span style="--level:55%"></span></div></article>
+      </div>
+      <p class="skill-disclaimer">Os indicadores representam minha autoavaliação atual e não certificações.</p>
+    </section>
+
+    <section class="section-wrap section" id="projetos">
+      <div class="section-label"><span>03</span> PROJETOS</div>
+      <div class="section-heading heading-row"><div><h2>Algumas coisas que <span class="gradient-text">estou criando.</span></h2><p>Projetos acadêmicos e pessoais. Atualizarei esta seção conforme minha experiência crescer.</p></div><span class="project-count">02 PROJETOS</span></div>
+      <div class="projects-grid">
+        <article class="project-card">
+          <div class="project-visual visual-portfolio"><div class="mini-browser"><div class="mini-dots">● ● ●</div><div class="mini-title">PORTFÓLIO<span>.</span></div><div class="mini-line"></div><div class="mini-blocks"><i></i><i></i><i></i></div></div><span class="project-index">01 / WEB</span></div>
+          <div class="project-info"><div class="project-tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span></div><h3>Portfólio pessoal</h3><p>Site responsivo para apresentar minha trajetória, habilidades, projetos e canais de contato.</p><span class="project-status">Projeto atual <i></i></span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual visual-placeholder"><div class="placeholder-symbol">＋</div><span class="project-index">02 / EM BREVE</span></div>
+          <div class="project-info"><div class="project-tags"><span>Estudos</span><span>Prática</span></div><h3>Próximo projeto</h3><p>Este espaço será atualizado com um novo projeto, seus objetivos, tecnologias e aprendizados.</p><span class="project-status">Em planejamento <i></i></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap section" id="trajetoria">
+      <div class="section-label"><span>04</span> TRAJETÓRIA</div>
+      <div class="section-heading"><h2>Minha jornada de <span class="gradient-text">aprendizado.</span></h2><p>Uma visão geral da minha formação e disponibilidade semanal.</p></div>
+      <div class="journey-grid">
+        <article class="journey-card"><span class="timeline-mark"></span><div class="journey-date">FORMAÇÃO ATUAL</div><h3>Técnico em Informática</h3><p class="journey-place">Instituição de ensino • Em andamento</p><p>Estudo fundamentos de informática, lógica de programação e desenvolvimento de páginas web.</p></article>
+        <article class="journey-card"><span class="timeline-mark"></span><div class="journey-date">PRÓXIMO PASSO</div><h3>Ampliar meu portfólio</h3><p class="journey-place">Projetos acadêmicos e pessoais</p><p>Praticar os conhecimentos adquiridos, documentar projetos e aprender novas tecnologias.</p></article>
+      </div>
+      <div class="availability">
+        <div><h3>Disponibilidade semanal</h3><p>Exemplo de organização. Personalize de acordo com sua rotina real.</p></div>
+        <div class="table-scroll"><table><thead><tr><th>Dia</th><th>Manhã</th><th>Tarde</th><th>Noite</th></tr></thead><tbody>
+          <tr><th>Segunda a sexta</th><td>Estudos</td><td>Atividades</td><td>Projetos</td></tr>
+          <tr><th>Sábado</th><td>Projetos</td><td>Livre</td><td>Livre</td></tr>
+          <tr><th>Domingo</th><td colspan="3">Descanso e planejamento</td></tr>
+        </tbody></table></div>
+      </div>
+    </section>
+
+    <section class="section-wrap contact-section" id="contato">
+      <div class="contact-panel">
+        <div class="section-label"><span>05</span> CONTATO</div>
+        <div class="contact-layout">
+          <div><h2>Tem uma ideia?<br><span class="gradient-text">Vamos conversar.</span></h2><p>Use o formulário para preparar uma mensagem. Seu aplicativo de e-mail será aberto para você revisar e enviar.</p><div class="contact-note"><span>✉</span><span>Sem envio automático ou coleta de dados neste site.</span></div></div>
+          <form id="form-contato" class="contact-form">
+            <div class="field-row"><div class="form-field"><label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como podemos te chamar?" minlength="2" maxlength="70" required></div><div class="form-field"><label for="email">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="voce@exemplo.com" maxlength="120" required></div></div>
+            <div class="form-field"><label for="assunto">Assunto</label><input id="assunto" name="assunto" type="text" placeholder="Assunto da mensagem" maxlength="100" required></div>
+            <div class="form-field"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva sua mensagem..." minlength="10" maxlength="1500" required></textarea></div>
+            <button class="button button-primary submit-button" type="submit">Preparar e-mail <span aria-hidden="true">↗</span></button>
+            <p id="mensagem-retorno" class="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
     </section>
   </main>
+
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#inicio">SEU<span>NOME.</span></a>
-    <p>Portfólio desenvolvido com HTML5, CSS3 e JavaScript.</p>
-    <p>© <span id="ano-atual"></span> Seu Nome. Todos os direitos reservados.</p>
+    <div class="footer-inner"><a class="brand" href="#inicio">SN<span>.</span></a><p>Feito com dedicação, HTML, CSS e JavaScript.</p><a class="back-top" href="#inicio">Voltar ao topo ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="ano-atual"></span> Seu Nome. Todos os direitos reservados.</span><span>Design & desenvolvimento pessoal</span></div>
   </footer>
-  <script src="js/script.js"></script>
 </body>
 </html>
