@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 520" role="img" aria-labelledby="title desc">
+<title id="title">Ilustração de uma pessoa trabalhando no computador</title>
+<desc id="desc">Uma pessoa estilizada diante de um notebook, com formas geométricas azuis ao fundo.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dbeafe"/><stop offset="1" stop-color="#93c5fd"/></linearGradient></defs>
+<rect width="520" height="520" rx="36" fill="url(#bg)"/><circle cx="410" cy="105" r="55" fill="#bfdbfe"/><circle cx="95" cy="390" r="70" fill="#bfdbfe"/>
+<path d="M105 390c25-90 95-135 155-135s130 45 155 135v55H105z" fill="#1e40af"/>
+<circle cx="260" cy="190" r="76" fill="#f2c6a0"/><path d="M184 188c-8-72 28-112 81-112 54 0 88 40 80 112-19-18-34-47-38-66-26 29-72 46-123 47z" fill="#1e293b"/>
+<path d="M215 257h90l40 80H175z" fill="#f8fafc"/><rect x="120" y="330" width="280" height="130" rx="14" fill="#0f172a"/><rect x="137" y="346" width="246" height="96" rx="7" fill="#60a5fa"/><path d="M85 465h350l-25 22H110z" fill="#334155"/><path d="M208 382h104M208 401h72" stroke="#eff6ff" stroke-width="9" stroke-linecap="round"/>
+</svg>
