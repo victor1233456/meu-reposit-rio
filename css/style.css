@@ -49,3 +49,8 @@ button,a{-webkit-tap-highlight-color:transparent}
 .section{padding-top:75px}.about-layout,.contact-layout{grid-template-columns:1fr;gap:20px}.value-grid{grid-template-columns:1fr;gap:11px;margin-top:30px}.value-card{padding:19px}.skills-grid{grid-template-columns:1fr 1fr;gap:10px}.skill-card{padding:16px}.skill-level{font-size:.58rem}.skill-card p{font-size:.8rem;min-height:110px}.projects-grid,.journey-grid{grid-template-columns:1fr}.project-visual{height:190px}.heading-row{align-items:start;flex-direction:column;gap:8px}.contact-section{padding-top:70px;padding-bottom:65px}.contact-panel{padding:24px 18px}.field-row{grid-template-columns:1fr}.footer-inner,.footer-bottom{flex-wrap:wrap}.footer-inner{justify-content:space-between}.footer-inner p{order:3;width:100%}.footer-bottom{font-size:.62rem}}
 @media(max-width:380px){.skills-grid{grid-template-columns:1fr}.skill-card p{min-height:auto}.hero-meta{font-size:.68rem}.hero-actions .button{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Foto de perfil na apresentação principal */
+.hero-photo{display:flex;justify-content:center;align-items:center;position:relative;min-height:390px}
+.hero-photo img{display:block;width:100%;max-width:350px;aspect-ratio:1/1;object-fit:cover;object-position:center;border-radius:24px;border:2px solid var(--cor-primaria);box-shadow:0 20px 60px #7c5cff35}
+@media(max-width:680px){.hero-photo{min-height:0;margin:8px auto 0}.hero-photo img{max-width:280px}}
